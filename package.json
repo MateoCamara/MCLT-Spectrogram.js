@@ -1,0 +1,33 @@
+{
+  "name": "mclt-spectrogram",
+  "version": "1.0.0",
+  "description": "Forward Modulated Complex Lapped Transform (MCLT) spectrogram for the browser and Node, using math.js. JavaScript port of Python mdct.fast.mclt.",
+  "main": "mclt.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "mathjs": "^15.0.0"
+  },
+  "keywords": [
+    "mclt",
+    "mdct",
+    "lapped-transform",
+    "spectrogram",
+    "dsp",
+    "audio",
+    "phase",
+    "malvar",
+    "mathjs"
+  ],
+  "author": "Mateo Cámara",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MateoCamara/MCLT-Spectrogram.js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MateoCamara/MCLT-Spectrogram.js/issues"
+  },
+  "homepage": "https://github.com/MateoCamara/MCLT-Spectrogram.js#readme"
+}
