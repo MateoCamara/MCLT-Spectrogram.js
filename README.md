@@ -98,6 +98,26 @@ npm test        # runs node test.js
   processing,"* ICASSP, 1999.
 - The Python `mdct` package by Nils Werner: <https://github.com/nils-werner/mdct>.
 
+## Citation
+
+This code is part of the work published in the paper below. If you use it, please cite:
+
+```bibtex
+@article{camara2022phase,
+  title={Phase-Aware Transformations in Variational Autoencoders for Audio Effects},
+  author={C{\'a}mara, Mateo and Blanco, Jos{\'e} Luis},
+  journal={Journal of the Audio Engineering Society},
+  volume={70},
+  number={9},
+  pages={731--741},
+  year={2022},
+  publisher={Audio Engineering Society},
+  doi={10.17743/jaes.2022.0042}
+}
+```
+
+Audio examples: <https://mateocamara.github.io/phase-vae/>.
+
 ## License
 
 Released under the [MIT License](LICENSE).
